@@ -14,4 +14,15 @@ COMPLETE 82/82, zero frame/readiness timeouts, all visible, fresh live observed,
 | RAF/s |54.53/60.11|59.5/65.89|83.8/90.3|82.46/87.07|
 | Readiness ms |580/632|595/667|623/726|584/622|
 SVG start→cycle20→cooldown RSS 1490.38→2336.61→2563.41 MiB; GPU RSS 239.27→343.16→556.14; heap 56.74→114.88→130.37. Final 19 retained Studio tiles, rendering false, LED count 0, canvas delta +2, listeners +295, DOM -158, WebGL created +1/lost 0. RSS aggregate not unique physical memory, GPU RSS not VRAM, RAF FPS proxy, readiness proxy, retention not proof of unlimited leak.
-Proposed future work: stop hidden renderers, bounded eviction of GPU resources, decouple live engine from SVG presentation, reduce per-frame computation, version static cache. Preserve visual geometry, shared live polling, safety gates, functional parity. Proposed targets (not acceptance promises): 50–60 FPS, final RSS ≤1600 MiB, GPU RSS ≤280 MiB, heap ≤75 MiB, SVG CPU ≤60%, final retained tiles 0, RSS growth ≤10%. No production changes, no deployment, no additional costs. Full exact script and raw JSON must be archived/verified before calling this checkpoint complete.
+Proposed future work: stop hidden renderers, bounded eviction of GPU resources, decouple live engine from SVG presentation, reduce per-frame computation, version static cache. Preserve visual geometry, shared live polling, safety gates, functional parity. Proposed targets (not acceptance promises): 50–60 FPS, final RSS ≤1600 MiB, GPU RSS ≤280 MiB, heap ≤75 MiB, SVG CPU ≤60%, final retained tiles 0, RSS growth ≤10%. No production changes, no deployment, no additional costs. The benchmark runner is archived and verified below. Raw JSON still needs owner-side byte-preserving transfer and review before any publication.
+
+## Immutable runner checkpoint (refs #2)
+- Runner: [live-bahn-turbo-baseline-v2.2.sh](./live-bahn-turbo-baseline-v2.2.sh)
+- Checksum: [live-bahn-turbo-baseline-v2.2.sha256](./live-bahn-turbo-baseline-v2.2.sha256)
+- Script commit: 50b92c5081bfe6d545df4460e0b47cc000d3439c
+- SHA-256: 9f5006f4eb47a828ab45e19e5219b2b7f0aed017d6b595470400238542b1f4c5
+- Git mode: 100755; verified exact readback against archived content and matching SHA-256 before advancing archive branch.
+- Source: the previously supplied v2.2 Terminal block, transcribed as a shell file with a #!/bin/bash shebang; no deliberate benchmark logic or parameter changes. Original executed stdin was not persisted or independently hashed; byte identity with that actual Terminal execution cannot be independently established.
+- The script deliberately preserves the original working directory, local endpoint :18865, environment, protocol and baseline label. For AFTER, run against the intended isolated candidate served at the same endpoint, verify runtime identity and distinguish reports by their recorded HEAD and filename timestamp. Do not silently change the runner.
+- No benchmark rerun, optimization, deployment, merge or production change performed.
+- Original JSON remains on the Mac Desktop. Repository visibility is PUBLIC; do not upload the raw JSON before reviewing for secrets and private identifiers. Preserve original bytes locally in the allowed workspace with SHA-256; publish only reviewed evidence if appropriate. This checkpoint does not yet include raw JSON or verified remote availability of the local source HEAD.
