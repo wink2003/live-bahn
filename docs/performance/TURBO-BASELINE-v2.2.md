@@ -1,0 +1,17 @@
+# LIVE-BAHN-TURBO-01 — BEFORE checkpoint
+2026-12-10; [Issue #2](https://github.com/wink2003/live-bahn/issues/2), [measured evidence](https://github.com/wink2003/live-bahn/issues/2#issuecomment-7596906238).
+Local source HEAD 5fba9014218ba4b644bef95df023612ef8db45eb (not found in remote repository, HTTP 422). Archive branch based on remote main, not a source/deployment candidate. No optimization authorized yet.
+Original report: Desktop/LIVE-BAHN-TURBO-baseline-2026-12-10T18-45-17-042Z.json (MacGateway denies Desktop access; raw JSON not archived yet).
+Protocol: Node 26.13.1, playwright-core 1.65.2 in ~/.local/live-bahn-perf/node_modules, Chromium 159.0.8154.6, headed 1440x900 DPR1, manual login, local DEV port 18865, cold HTTP cache then warm, 20 cycles City→Studio→LED→SVG, settle 2000 ms, sample 1500 ms, final 35000 ms cooldown, 82 samples. Real visible #quick-layer-options [data-view-target] controls; verify internal and visible aria-pressed. No forced hidden clicks. Do not change protocol for AFTER comparison.
+COMPLETE 82/82, zero frame/readiness timeouts, all visible, fresh live observed, all process metrics and source hashes available per report. Cold interface 1527 ms/live 1616 ms; warm 1672/1755 ms.
+| Metric median / p95 | SVG | City | Studio | LED |
+|---|---:|---:|---:|---:|
+| FPS |27.39/30|29.68/32.99|28/30.33|27.69/29.33|
+| CPU % |153.75/174.4|132.2/145.7|128.6/184.1|150.3/171|
+| RSS MiB |2219.5/2329.28|2202.09/2317.02|2221.21/2330.52|2229.55/2322.91|
+| GPU RSS MiB |326.57/338.89|323.39/337.36|322.13/335.95|323.65/336.8|
+| Heap MiB |102.36/122.2|116.17/140.29|119.44/145.79|98.77/115.55|
+| RAF/s |54.53/60.11|59.5/65.89|83.8/90.3|82.46/87.07|
+| Readiness ms |580/632|595/667|623/726|584/622|
+SVG start→cycle20→cooldown RSS 1490.38→2336.61→2563.41 MiB; GPU RSS 239.27→343.16→556.14; heap 56.74→114.88→130.37. Final 19 retained Studio tiles, rendering false, LED count 0, canvas delta +2, listeners +295, DOM -158, WebGL created +1/lost 0. RSS aggregate not unique physical memory, GPU RSS not VRAM, RAF FPS proxy, readiness proxy, retention not proof of unlimited leak.
+Proposed future work: stop hidden renderers, bounded eviction of GPU resources, decouple live engine from SVG presentation, reduce per-frame computation, version static cache. Preserve visual geometry, shared live polling, safety gates, functional parity. Proposed targets (not acceptance promises): 50–60 FPS, final RSS ≤1600 MiB, GPU RSS ≤280 MiB, heap ≤75 MiB, SVG CPU ≤60%, final retained tiles 0, RSS growth ≤10%. No production changes, no deployment, no additional costs. Full exact script and raw JSON must be archived/verified before calling this checkpoint complete.
