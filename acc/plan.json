@@ -159,6 +159,17 @@
     },
     {
       "text": "Only the owner accepts or cancels milestones. The roadmap itself does not authorize protected operations."
+    },
+    {
+      "milestone": "s1",
+      "text": "Owner-approved LB-FINAL-LOOP-01: live-dev-claude (Mac) owns S1/S2 isolated DEV integration, remaining defects, Control Center and release qualification; protected operations require separate approval."
+    },
+    {
+      "milestone": "s3",
+      "text": "LB-FINAL-LOOP-01: live-ops-claude (server) owns read-only S3 inventory, authority and installation planning. No production writes, secrets, spending or new rights."
+    },
+    {
+      "text": "LB-FINAL-LOOP-01: live-review-claude (server) independently reviews both results before owner acceptance. Codex is not assigned. Avoid concurrent edits and duplicate work; all existing gates remain mandatory."
     }
   ]
 }
