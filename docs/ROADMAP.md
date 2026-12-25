@@ -1,3 +1,31 @@
+# Live-Bahn — canonical roadmap LB-ARCH-CLEAN-02
+
+**ACTIVE — owner approved 2026-12-25.** Supersedes CLEAN-01 as the planning baseline, not its security policies. Initial clean Native installation is a supervised, separately authorized agent-assisted operation; subsequent routine releases use Control Center. This document grants no execution authorization.
+
+## Ordered gates
+
+| ID | Outcome | Required acceptance |
+|---|---|---|
+| S1 | DEV READY | Finish relevant INT-05R R1–R5, independent review, separately approved INT-05C, real INT-06 runtime acceptance and INT-07 checkpoint. Verify live feed, Cologne/Bonn, map and schematic. |
+| S2 | CONTROL CENTER READY | Existing panel integrated with accepted DEV; dedicated release identity, source reconciliation, exact release/launcher pins, qualified package, routine update, backup and rollback. |
+| S3 | SERVER PREFLIGHT | Read-only inventory of files, units, dependencies, data, ownership, network and storage; KEEP/MIGRATE/REPLACE/QUARANTINE/REMOVE/UNKNOWN, unknown protected. Verify canonical Guard/Passkey/A2 and agree exact installation plan. |
+| S4 | CLEAN INSTALL | Protected complete backup outside cleanup scope, exact SHA256 and isolated functional restore/DR PASS before installation. Separately authorized supervised agent-assisted clean Native installation, preferably side-by-side; no conflicting ports, shared writes or duplicate scheduler. Preserve existing production until verified replacement. |
+| S5 | PRODUCTION ACCEPTANCE | Separately authorized reversible cutover, measured downtime, HTTPS/auth/API/map/schematic/live Cologne/Bonn, refresh, resources, reboot and recovery; verify routine release and rollback under separate approvals. Observe stability and preserve rollback. |
+| S6 | FINAL CLEANUP | Only after acceptance and stability, separately authorized exact SHA256-bound cleanup manifest, no wildcard deletion; verify protected services, final receipts, checkpoint and runbook. |
+
+## Scope and evidence
+
+- Preserve existing installer/uninstaller, migration engine, test results and checkpoints. Universal installation automation and its full repeat interruption matrix are deferred, not DEV blockers. Complete the already-running matrix without interruption; do not require a second full universal-installer matrix solely for DEV completion.
+- Integrate only qualified changes needed for DEV, Control Center, routine release, backup and rollback. Preserve remaining work separately. Mark deferred or untested components DEFERRED / NOT TESTED, never PASS. Any component actually used for installation or release requires appropriate qualification.
+- Finish local regression, package qualification and independent review of release scope; no redundant tests without technical need. Local lab PASS is not real runtime acceptance.
+- [LB-ARCH-ACCOUNT-01](ARCHITECTURE-ACCOUNTS.md) remains mandatory: ACCNT-01–10 apply to the relevant S1–S6 operations; installer-specific automation may be deferred, but ownership, least privilege, source reconciliation, authority, protected backup/restore, supervised first release and reboot recovery are not waived.
+- Preserve all CLEAN-01 non-negotiable safety constraints below. Guard, Passkey and A2 remain fail-closed; exact operation/artifact/scope authorization is required. External authority blockers remain HOLD. No server changes, new ACC dispatch, extra spending or approval bypass is authorized here.
+- Continue the existing local Full DEV Loop within the narrowed scope. Read actual evidence before advancing; do not infer completion from dispatch. Keep sensitive operational evidence out of this public repository.
+
+## Historical baseline — LB-ARCH-CLEAN-01 (SUPERSEDED)
+
+The following original roadmap is preserved verbatim for history. Its milestone ordering and historical handover are not the active plan; its non-negotiable safety constraints remain applicable.
+
 # Live-Bahn — canonical roadmap LB-ARCH-CLEAN-01
 
 Effective 2026-12-24. Owner-directed planning baseline. Supersedes in-place upgrade as the target migration strategy, not existing security policies. This document grants no execution authorization.
