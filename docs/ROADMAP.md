@@ -26,6 +26,12 @@ Effective 2026-12-24. Owner-directed planning baseline. Supersedes in-place upgr
 - Optional after first accepted release: ACC mobile automation if a verified canonical Terminal route is available, cosmetic panel improvements, additional monitoring, further performance and 3D enhancements.
 - Keep sensitive runtime evidence, credentials, private paths and internal security details out of this public repository.
 
+## Account separation addendum (2026-12-25)
+
+[LB-ARCH-ACCOUNT-01](ARCHITECTURE-ACCOUNTS.md) adds mandatory account-separation and release-readiness gates ACCNT-01–10 to M2–M8 and M10 without replacing any existing M1–M10 acceptance requirement. In particular, verify source reconciliation and dedicated release identity, installer ownership, canonical authority, protected backup/restore, supervised first release and reboot recovery. Keep private operational evidence outside this public repository.
+
+The independent full local development loop is authorized only within its existing local scope. Real INT-06/07, actual server transfer, authority verification and production acceptance require their own evidence and approvals. No server execution or new task dispatch is authorized by this document.
+
 ## Current handover
 
 M1 is active at INT-05R; implementation and independent acceptance are pending. INT-05C and production changes remain HOLD. Read actual task evidence before advancing; do not infer completion from dispatch. Future chats should read this document first, reconcile actual evidence, and continue the earliest unmet gate. Update progress only with verified receipts; preserve historical records.
