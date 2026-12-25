@@ -4,7 +4,7 @@
       "key": "s1",
       "title": "DEV READY",
       "state": "RUNNING",
-      "scope": "CLEAN-02 ACTIVE. Finish relevant INT-05R, local integration and independent review; preserve deferred installer evidence. INT-05C separately approved.",
+      "scope": "CLEAN-03 ACTIVE. Finish relevant INT-05R, local integration and independent review; preserve deferred installer evidence. INT-05C separately approved.",
       "acceptance": "Real INT-06: live feed, Cologne/Bonn, map/schematic; INT-07 exact checkpoint.",
       "items": [
         {
@@ -50,7 +50,7 @@
       "key": "s3",
       "title": "SERVER PREFLIGHT",
       "state": "BACKLOG",
-      "scope": "Read-only inventory; KEEP/MIGRATE/REPLACE/QUARANTINE/REMOVE/UNKNOWN; protect unknown. Verify canonical Guard/Passkey/A2.",
+      "scope": "Read-only inventory; KEEP/MIGRATE/REPLACE/QUARANTINE/REMOVE/UNKNOWN; protect unknown. Verify canonical Guard/Passkey/A2. Prepare exact fresh-install cleanup manifest and downtime plan.",
       "acceptance": "Exact approved installation plan; authority verified, otherwise HOLD.",
       "items": [
         {
@@ -69,21 +69,21 @@
     },
     {
       "key": "s4",
-      "title": "CLEAN INSTALL",
+      "title": "BACKUP & CLEAN INSTALL",
       "state": "BACKLOG",
-      "scope": "One-time supervised agent-assisted clean Native installation; no universal installer required. Preserve current production; avoid shared writes, port and scheduler conflicts.",
-      "acceptance": "Protected backup outside cleanup scope, SHA256, isolated functional DR PASS, separate authorization and staged health.",
+      "scope": "Fresh installation from zero in authorized maintenance, target approximately 60 minutes. Before downtime qualify package, fresh timetable and timed rehearsal. Remove only exact approved Live-Bahn components; protect unknown and unrelated services.",
+      "acceptance": "Protected backup outside cleanup scope, SHA256, isolated functional DR PASS before removal; separate stop/cleanup/install authorization, exact manifest, tested rollback deadline and fresh installation health.",
       "items": [
         {
-          "title": "Protected backup and restore",
+          "title": "Protected backup and isolated functional DR",
           "done": false
         },
         {
-          "title": "Separately authorized clean installation",
+          "title": "Approved exact manifest and timed rehearsal",
           "done": false
         },
         {
-          "title": "Verify staged candidate",
+          "title": "Separately authorized cleanup and fresh installation",
           "done": false
         }
       ]
@@ -92,11 +92,11 @@
       "key": "s5",
       "title": "PRODUCTION ACCEPTANCE",
       "state": "BACKLOG",
-      "scope": "Separately authorized reversible cutover; preserve rollback and observe stability.",
+      "scope": "Separately authorized fresh production startup; measure downtime, preserve rollback and observe stability.",
       "acceptance": "HTTPS/auth/API/map/schematic/live Cologne/Bonn, refresh, resources, reboot, recovery, routine release and rollback verified.",
       "items": [
         {
-          "title": "Authorized cutover",
+          "title": "Authorized fresh production startup",
           "done": false
         },
         {
@@ -115,13 +115,13 @@
     },
     {
       "key": "s6",
-      "title": "FINAL CLEANUP",
+      "title": "FINAL VERIFICATION",
       "state": "BACKLOG",
-      "scope": "After acceptance and stability only; exact SHA256-bound manifest, separate approval, no wildcard deletion.",
+      "scope": "Verify absence of legacy components and stability; residual cleanup only with separate exact SHA256-bound manifest approval, no wildcard deletion.",
       "acceptance": "Protected services verified; final receipts, checkpoint and runbook.",
       "items": [
         {
-          "title": "Approved exact cleanup manifest",
+          "title": "Verify legacy absence and residual cleanup scope",
           "done": false
         },
         {
@@ -170,6 +170,13 @@
     },
     {
       "text": "LB-FINAL-LOOP-01: live-review-claude (server) independently reviews both results before owner acceptance. Codex is not assigned. Avoid concurrent edits and duplicate work; all existing gates remain mandatory."
+    },
+    {
+      "text": "Owner-approved LB-ARCH-CLEAN-03 supersedes CLEAN-02 side-by-side and cleanup ordering: fresh Native installation from zero after protected backup and isolated functional DR PASS; planned website downtime approximately 60 minutes. Historical decisions remain for audit, not active where superseded."
+    },
+    {
+      "milestone": "s4",
+      "text": "Before downtime qualify exact package, fresh timetable, timed rehearsal and rollback deadline. Stop, cleanup, install and startup require separate scoped authorization. Exact SHA256-bound Live-Bahn-only manifest; no wildcard deletion. Protect unknown items, Orbit, ACC, Online School, unrelated services, shared storage and backups. No new rights or spending without approval."
     }
   ]
 }
