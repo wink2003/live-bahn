@@ -1,0 +1,164 @@
+{
+  "milestones": [
+    {
+      "key": "s1",
+      "title": "DEV READY",
+      "state": "RUNNING",
+      "scope": "CLEAN-02 ACTIVE. Finish relevant INT-05R, local integration and independent review; preserve deferred installer evidence. INT-05C separately approved.",
+      "acceptance": "Real INT-06: live feed, Cologne/Bonn, map/schematic; INT-07 exact checkpoint.",
+      "items": [
+        {
+          "title": "Final integrated DEV package and regression",
+          "done": false
+        },
+        {
+          "title": "Independent review",
+          "done": false
+        },
+        {
+          "title": "Separately approved INT-05C",
+          "done": false
+        },
+        {
+          "title": "Real INT-06 and INT-07",
+          "done": false
+        }
+      ]
+    },
+    {
+      "key": "s2",
+      "title": "CONTROL CENTER READY",
+      "state": "BACKLOG",
+      "scope": "Existing panel, dedicated release identity, source reconciliation, exact launcher/release pins, routine release, backup and rollback.",
+      "acceptance": "Qualified package and verified panel integration, update and rollback; no authority bypass.",
+      "items": [
+        {
+          "title": "Release identity and source reconciliation",
+          "done": false
+        },
+        {
+          "title": "Launcher pins and package",
+          "done": false
+        },
+        {
+          "title": "Panel acceptance and routine rollback",
+          "done": false
+        }
+      ]
+    },
+    {
+      "key": "s3",
+      "title": "SERVER PREFLIGHT",
+      "state": "BACKLOG",
+      "scope": "Read-only inventory; KEEP/MIGRATE/REPLACE/QUARANTINE/REMOVE/UNKNOWN; protect unknown. Verify canonical Guard/Passkey/A2.",
+      "acceptance": "Exact approved installation plan; authority verified, otherwise HOLD.",
+      "items": [
+        {
+          "title": "Inventory and dependencies",
+          "done": false
+        },
+        {
+          "title": "Canonical authority verification",
+          "done": false
+        },
+        {
+          "title": "Owner installation plan",
+          "done": false
+        }
+      ]
+    },
+    {
+      "key": "s4",
+      "title": "CLEAN INSTALL",
+      "state": "BACKLOG",
+      "scope": "One-time supervised agent-assisted clean Native installation; no universal installer required. Preserve current production; avoid shared writes, port and scheduler conflicts.",
+      "acceptance": "Protected backup outside cleanup scope, SHA256, isolated functional DR PASS, separate authorization and staged health.",
+      "items": [
+        {
+          "title": "Protected backup and restore",
+          "done": false
+        },
+        {
+          "title": "Separately authorized clean installation",
+          "done": false
+        },
+        {
+          "title": "Verify staged candidate",
+          "done": false
+        }
+      ]
+    },
+    {
+      "key": "s5",
+      "title": "PRODUCTION ACCEPTANCE",
+      "state": "BACKLOG",
+      "scope": "Separately authorized reversible cutover; preserve rollback and observe stability.",
+      "acceptance": "HTTPS/auth/API/map/schematic/live Cologne/Bonn, refresh, resources, reboot, recovery, routine release and rollback verified.",
+      "items": [
+        {
+          "title": "Authorized cutover",
+          "done": false
+        },
+        {
+          "title": "Runtime and reboot acceptance",
+          "done": false
+        },
+        {
+          "title": "Routine release and rollback",
+          "done": false
+        },
+        {
+          "title": "Stability observation",
+          "done": false
+        }
+      ]
+    },
+    {
+      "key": "s6",
+      "title": "FINAL CLEANUP",
+      "state": "BACKLOG",
+      "scope": "After acceptance and stability only; exact SHA256-bound manifest, separate approval, no wildcard deletion.",
+      "acceptance": "Protected services verified; final receipts, checkpoint and runbook.",
+      "items": [
+        {
+          "title": "Approved exact cleanup manifest",
+          "done": false
+        },
+        {
+          "title": "Verify unrelated services",
+          "done": false
+        },
+        {
+          "title": "Final checkpoint and runbook",
+          "done": false
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "text": "LB-ARCH-CLEAN-02 supersedes CLEAN-01 without weakening existing safety requirements."
+    },
+    {
+      "text": "Initial clean Native installation is performed by a dedicated agent under owner supervision. Subsequent routine releases use Control Center."
+    },
+    {
+      "text": "Universal installer, universal uninstaller, migration engine and full installer matrix on the final HEAD are deferred."
+    },
+    {
+      "text": "DEV integration, Control Center, dedicated release identity, routine release, backup and rollback remain mandatory."
+    },
+    {
+      "text": "Canonical Guard, Passkey, A2 and all safety gates remain mandatory and fail closed."
+    },
+    {
+      "text": "Existing production remains operational until the staged candidate is verified and cutover is separately authorized."
+    },
+    {
+      "text": "Unknown inventory items are protected. Cleanup requires production acceptance, stability and a separately approved exact SHA256-bound manifest."
+    },
+    {
+      "text": "Only the owner accepts or cancels milestones. The roadmap itself does not authorize protected operations."
+    }
+  ]
+}
