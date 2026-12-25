@@ -9,7 +9,7 @@
       "items": [
         {
           "title": "Final integrated DEV package and regression",
-          "done": false
+          "done": true
         },
         {
           "title": "Independent review",
@@ -28,7 +28,7 @@
     {
       "key": "s2",
       "title": "CONTROL CENTER READY",
-      "state": "BACKLOG",
+      "state": "BLOCKED",
       "scope": "Existing panel, dedicated release identity, source reconciliation, exact launcher/release pins, routine release, backup and rollback.",
       "acceptance": "Qualified package and verified panel integration, update and rollback; no authority bypass.",
       "items": [
@@ -49,7 +49,7 @@
     {
       "key": "s3",
       "title": "SERVER PREFLIGHT",
-      "state": "BACKLOG",
+      "state": "BLOCKED",
       "scope": "Read-only inventory; KEEP/MIGRATE/REPLACE/QUARANTINE/REMOVE/UNKNOWN; protect unknown. Verify canonical Guard/Passkey/A2. Prepare exact fresh-install cleanup manifest and downtime plan.",
       "acceptance": "Exact approved installation plan; authority verified, otherwise HOLD.",
       "items": [
@@ -181,6 +181,18 @@
     {
       "milestone": "s4",
       "text": "Owner-approved CLEAN-03 scope clarification: no separate automated installer, universal uninstaller or new deployment engine. Mac Claude prepares a self-contained release component set, dependencies, configurations, checksums and step-by-step runbook. Server Claude performs the one-time fresh installation under owner supervision after all existing safety gates. Subsequent routine releases use existing Release Manager. Preserve useful work, tests, backup, DR and checkpoints; do not interrupt or duplicate active tasks. Review completed Mac output before deciding minimal corrections. No production authorization is granted."
+    },
+    {
+      "milestone": "s1",
+      "text": "2026-12-26 evidence reconciliation: local integrated DEV package/regression done (isolated candidate 52ae884ae4e3530457b1377f71b122a7e67b4971 and tools ff091a65c99a1dda7da015c31e2189180856d9d7, both clean via MacGateway; ACC report t-fe5ac2cb06c99a013f9486bf9a4b15ed reports 802 passing rehearsal checks after correction). This is local work only, not owner acceptance or fresh-install qualification. Independent final review, INT-05C and real INT-06/07 remain open. Mac component-set task t-0d296c76002a2ced74b0159ee12dfc9b CLAIMED; no reply yet."
+    },
+    {
+      "milestone": "s2",
+      "text": "2026-12-26 BLOCKED: r2 package and launcher procedures prepared, but dedicated release identity, source reconciliation, final launcher pins, server tooling coverage and real panel update/rollback acceptance incomplete. Current-release dependencies must be resolved for CLEAN-03. No S2 item marked done."
+    },
+    {
+      "milestone": "s3",
+      "text": "2026-12-26 BLOCKED: server inventory and installation contract reported in t-d8fc5858df30bdeb2f7cc39208ff68ce and t-3bfe511e7bd80dc25c4dddec618a99eb. Root-only inventory/hashes incomplete, preview dependency and volatile MemoryHigh unresolved, canonical Guard/Passkey/A2 unverified, exact owner installation plan not approved. Timetable in inspected bundle ends 2027-01-04; installed behavior not verified. No S3 item done. S4-S6 remain backlog, no protected backup/DR PASS, approved manifest/rehearsal, installation or production acceptance. No authorization granted."
     }
   ]
 }
