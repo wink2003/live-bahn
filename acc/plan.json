@@ -177,6 +177,10 @@
     {
       "milestone": "s4",
       "text": "Before downtime qualify exact package, fresh timetable, timed rehearsal and rollback deadline. Stop, cleanup, install and startup require separate scoped authorization. Exact SHA256-bound Live-Bahn-only manifest; no wildcard deletion. Protect unknown items, Orbit, ACC, Online School, unrelated services, shared storage and backups. No new rights or spending without approval."
+    },
+    {
+      "milestone": "s4",
+      "text": "Owner-approved CLEAN-03 scope clarification: no separate automated installer, universal uninstaller or new deployment engine. Mac Claude prepares a self-contained release component set, dependencies, configurations, checksums and step-by-step runbook. Server Claude performs the one-time fresh installation under owner supervision after all existing safety gates. Subsequent routine releases use existing Release Manager. Preserve useful work, tests, backup, DR and checkpoints; do not interrupt or duplicate active tasks. Review completed Mac output before deciding minimal corrections. No production authorization is granted."
     }
   ]
 }
