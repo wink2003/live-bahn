@@ -1,3 +1,32 @@
+# Live-Bahn — canonical roadmap LB-ARCH-CLEAN-03 — Fresh Native Installation
+
+**ACTIVE — owner approved 2026-12-25.** Supersedes CLEAN-02 and CLEAN-01 as planning baselines, not their security policies. Owner accepts approximately 60 minutes of planned website downtime. Initial clean Native installation is a supervised, separately authorized agent-assisted operation; subsequent routine releases use Control Center. This document grants no execution authorization.
+
+## Ordered gates
+
+| ID | Outcome | Required acceptance |
+|---|---|---|
+| S1 | DEV READY | Finish relevant INT-05R R1–R5, independent review, separately approved INT-05C, real INT-06 runtime acceptance and INT-07 checkpoint. Verify live feed, Cologne/Bonn, map and schematic. |
+| S2 | CONTROL CENTER READY | Existing panel integrated with accepted DEV; dedicated release identity, source reconciliation, exact release/launcher pins, qualified package, routine update, backup and rollback. |
+| S3 | SERVER PREFLIGHT | Read-only inventory of files, units, dependencies, data, ownership, network and storage; KEEP/MIGRATE/REPLACE/QUARANTINE/REMOVE/UNKNOWN, unknown protected. Verify canonical Guard/Passkey/A2 and agree exact installation plan. |
+| S4 | CLEAN INSTALL | Protected complete backup outside cleanup scope, exact SHA256 and isolated functional restore/DR PASS before installation. Before downtime qualify exact package, fresh timetable and timed rehearsal. Separately authorize stop, exact SHA256-bound Live-Bahn-only cleanup and fresh installation from zero; no wildcard deletion. Preserve rollback outside cleanup scope. |
+| S5 | PRODUCTION ACCEPTANCE | Separately authorized fresh production startup, measured downtime and tested rollback, HTTPS/auth/API/map/schematic/live Cologne/Bonn, refresh, resources, reboot and recovery; verify routine release and rollback under separate approvals. Observe stability and preserve rollback. |
+| S6 | FINAL VERIFICATION | Verify absence of legacy components, protected services, stability, final receipts, checkpoint and runbook. Residual cleanup requires separate exact-manifest authorization. |
+
+## Scope and evidence
+
+- Preserve existing installer/uninstaller, migration engine, test results and checkpoints. Universal installation automation and its full repeat interruption matrix are deferred, not DEV blockers. Complete the already-running matrix without interruption; do not require a second full universal-installer matrix solely for DEV completion.
+- Integrate only qualified changes needed for DEV, Control Center, routine release, backup and rollback. Preserve remaining work separately. Mark deferred or untested components DEFERRED / NOT TESTED, never PASS. Any component actually used for installation or release requires appropriate qualification.
+- Finish local regression, package qualification and independent review of release scope; no redundant tests without technical need. Local lab PASS is not real runtime acceptance.
+- [LB-ARCH-ACCOUNT-01](ARCHITECTURE-ACCOUNTS.md) remains mandatory: ACCNT-01–10 apply to the relevant S1–S6 operations; installer-specific automation may be deferred, but ownership, least privilege, source reconciliation, authority, protected backup/restore, supervised first release and reboot recovery are not waived.
+- Preserve all CLEAN-01/02 safety constraints except explicitly superseded side-by-side and post-acceptance legacy cleanup ordering. Current production serves until authorized maintenance; verified backup and isolated functional DR PASS precede removal. Protect unknown items, Orbit, ACC, Online School, shared storage, unrelated services and backups. Preserve TLS and authentication securely. Set a rehearsal-derived rollback deadline within the approximately 60-minute target; abort and restore if gates fail. No new rights or spending without separate approval. Guard, Passkey and A2 remain fail-closed; exact operation/artifact/scope authorization is required. External authority blockers remain HOLD. No server changes, new ACC dispatch, extra spending or approval bypass is authorized here.
+- Continue the existing local Full DEV Loop within the narrowed scope. Read actual evidence before advancing; do not infer completion from dispatch. Keep sensitive operational evidence out of this public repository.
+
+
+## Historical baseline — LB-ARCH-CLEAN-02 (SUPERSEDED)
+
+Original document preserved verbatim below, including CLEAN-01 history. Historical ordering is not active.
+
 # Live-Bahn — canonical roadmap LB-ARCH-CLEAN-02
 
 **ACTIVE — owner approved 2026-12-25.** Supersedes CLEAN-01 as the planning baseline, not its security policies. Initial clean Native installation is a supervised, separately authorized agent-assisted operation; subsequent routine releases use Control Center. This document grants no execution authorization.
