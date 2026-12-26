@@ -224,6 +224,14 @@
     {
       "milestone": "s3",
       "text": "FIX-01 server task t-9f984d6e4faccbea268e07abf23e081b REPLIED HOLD: proposed 56-path manifest, root-only hashes incomplete, canonical authority and production source unresolved, private reviewer route not verified. S2/S3 BLOCKED; S4-S6 BACKLOG. Lab progress does not qualify production backup/DR or installation. No production authorization."
+    },
+    {
+      "milestone": "s1",
+      "text": "2026-12-26 superseding earlier partial FIX-01 checkpoint: author task REPLIED; MacGateway confirms clean HEAD b142b927f2c2f66884799c984052b9f1afd82c3e and lab-final2.summary 52/52 install, 51/51 reboot, 4/4 backup, 14/14 restore (121/121; 1776s). Author reports no-preview 21/21 and unchanged Bonn 9 failures, 2 errors, 8 skips; independent confirmation pending. Owner approved separate local Claude reviewer, task t-13d85b622834a04ffc1c08717485672e CLAIMED, no reply. No transfer or publication authorized. S1 RUNNING, INT-05C HOLD, 1/20 done unchanged."
+    },
+    {
+      "milestone": "s3",
+      "text": "Local synthetic lab DR PASS does not qualify protected production backup or restore. Canonical authority, production source, exact inventory hashes, release identity and final launcher pins remain unresolved. S2/S3 BLOCKED; S4-S6 BACKLOG. No acceptance or production authorization."
     }
   ]
 }
