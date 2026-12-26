@@ -213,6 +213,9 @@
     {
       "milestone": "s3",
       "text": "FIX-01 preparation only: Server Claude proposed read-only D01-D08 host contract evidence, primary D05 full backup/restore coverage and exact manifest, D07 canonical authority mapping (fail closed), D08 source reconciliation; no sudo or root-only reads. Identify authorized private reviewer artifact route without permission changes; if unavailable report HOLD. Timetable historical file ends Jan 4, canonical bundle Jan 18 conditional on installed match; target before Jan 4, verify actual freshness and admission. No production authorization, backup execution, deployment or new rights. S2/S3 BLOCKED, S4-S6 BACKLOG."
+    },
+    {
+      "text": "Owner approves LB-CLEAN-03-FIX-01-MAC and FIX-01-SERVER as prepared at a58b0d6543c97c959c7e80575ebdfee256866928. Dispatch one task per waiting Claude participant after duplicate check. Mac isolated DEV only, server strictly read-only; reviewer after results. No sudo, production changes, deployment, new rights, spending or safety gate bypass. No milestone acceptance."
     }
   ]
 }
