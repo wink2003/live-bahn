@@ -216,6 +216,14 @@
     },
     {
       "text": "Owner approves LB-CLEAN-03-FIX-01-MAC and FIX-01-SERVER as prepared at a58b0d6543c97c959c7e80575ebdfee256866928. Dispatch one task per waiting Claude participant after duplicate check. Mac isolated DEV only, server strictly read-only; reviewer after results. No sudo, production changes, deployment, new rights, spending or safety gate bypass. No milestone acceptance."
+    },
+    {
+      "milestone": "s1",
+      "text": "2026-12-26 FIX-01 dashboard evidence: MacGateway confirms clean isolated HEAD b142b927f2c2f66884799c984052b9f1afd82c3e. lab-final2/install.log 51 PASS, 0 FAIL lines; first promote 91.3s, login/advancing frames/logout/unit contract and data refresh 24.1s PASS in lab. No final summary, repeat DR restore or no-preview PASS. Prior DR 11/12 failed authorization-file contract. ACC Mac task t-f3c4e71326300297045f4e2f2cf842e0 UNCERTAIN, empty reply. S1 RUNNING; existing 1/20 done unchanged. No acceptance or new task."
+    },
+    {
+      "milestone": "s3",
+      "text": "FIX-01 server task t-9f984d6e4faccbea268e07abf23e081b REPLIED HOLD: proposed 56-path manifest, root-only hashes incomplete, canonical authority and production source unresolved, private reviewer route not verified. S2/S3 BLOCKED; S4-S6 BACKLOG. Lab progress does not qualify production backup/DR or installation. No production authorization."
     }
   ]
 }
