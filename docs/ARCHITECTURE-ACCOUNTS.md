@@ -2,6 +2,10 @@
 
 Effective 2026-12-25. Addendum to [LB-ARCH-CLEAN-01](ROADMAP.md). Planning and acceptance requirements only; no execution authorization. Public-safe summary of the owner-provided account report; detailed operational evidence is retained privately.
 
+## Autonomy boundary (binding)
+
+Owner clarification 2026-12-26: Live-Bahn is autonomous. Its authorization, runtime, Release Manager, Control Center, backup, rollback and DR must work independently of Orbit. ACC/Gateway are optional development coordination/access tools; their access controls remain binding when used, but Orbit Guard/Passkey/A2 are not Live-Bahn acceptance or runtime dependencies. Verify Live-Bahn's own fail-closed, operation/artifact/scope-bound authorization and separate owner approvals. Missing Orbit integration alone is not a blocker. No production authorization.
+
 ## Architecture and evidence
 
 Separate development/release preparation identities from non-interactive runtime identities and unrelated projects. Apply least privilege, explicit ownership, and scoped administrative authority. Runtime identities must not modify release code. Ordinary unrelated-project identities must not write development or release resources or administer the service. Privileged administration is a distinct trust boundary, not proof of isolation from administrators.
@@ -15,7 +19,7 @@ The supplied report describes successful initial account separation, service rea
 | ACCNT-01 | M2 | Adapt existing release preparation and transfer configuration to the dedicated identity; verify exact target and artifact identity in isolation. |
 | ACCNT-02 | M2/M5 | Reconcile source histories, preserve both checkpoints, use a separate transfer branch; no automatic overwrite or force push. |
 | ACCNT-03 | M3 | Remove obsolete identity/path dependencies from installer and preparation tooling; test ownership, permissions, clean install, uninstall, interruption recovery and DR. |
-| ACCNT-04 | M4 | Independently verify least privilege and canonical Guard/Passkey/A2 authority for every protected operation, including backup where protected, rollback and recovery. Reject missing, expired, mismatched or replayed authorization; bind exact artifact and scope at execution. Existing administrative approval alone is not evidence of canonical authority. |
+| ACCNT-04 | M4 | Independently verify least privilege and Live-Bahn's own authorization for every protected operation, including backup where protected, rollback and recovery. Reject missing, expired, mismatched or replayed authorization; bind exact artifact and scope at execution. Existing administrative approval alone is not evidence of qualified Live-Bahn authority. |
 | ACCNT-05 | M5 | Read-only inventory of identities, ownership, effective permissions, dependencies and service boundaries; protect unknown resources. |
 | ACCNT-06 | M6/M7/M8 | Preserve protected backup and isolated restore PASS before staging; first release under the dedicated identity must be supervised, separately authorized and reversible. |
 | ACCNT-07 | M3/M10 | Verify isolated reboot recovery and actual service recovery at separately authorized runtime acceptance. |
@@ -31,4 +35,4 @@ Distinguish release rollback, installation rollback and account/permission rollb
 
 ## Development loop boundary
 
-The ongoing local development loop may implement and test these requirements in an independent lab within its existing authorization. It must not access the server, modify canonical DEV or production, change active services or schedulers, incur additional costs, or bypass security gates. Lab PASS never substitutes for real runtime acceptance. External authority, actual transfer, first release and reboot acceptance remain pending until independently verified. No new dispatch or approval is implied by this addendum.
+The ongoing local development loop may implement and test these requirements in an independent lab within its existing authorization. It must not access the server, modify canonical DEV or production, change active services or schedulers, incur additional costs, or bypass security gates. Lab PASS never substitutes for real runtime acceptance. Live-Bahn authority, actual transfer, first release and reboot acceptance remain pending until independently verified. No new dispatch or approval is implied by this addendum.
