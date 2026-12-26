@@ -201,6 +201,18 @@
     {
       "milestone": "s2",
       "text": "Mac task t-0d296c76002a2ced74b0159ee12dfc9b REPLIED; tools c08f9dd83d971853142dea8132a9d8ccbb8219f1 clean via MacGateway. Component set exists, but RUNBOOK invokes legacy installer and reports incompatible tooling/outbox/unit/drop-in. Independent review must reconcile with server reports t-3bfe511e7bd80dc25c4dddec618a99eb and t-d8fc5858df30bdeb2f7cc39208ff68ce. Lab tests are not server acceptance. S2/S3 remain BLOCKED; progress unchanged. Reviewer offline at check."
+    },
+    {
+      "milestone": "s1",
+      "text": "2026-12-26 independent review t-8a9124c51a8bf0d1a1093b4639069dc3: HOLD, S1/S2/S3 NOT READY. R1 NOT TESTED (Mac package inaccessible), R2 PARTIAL, R3 FAIL, R4 PARTIAL, R5 FAIL, R6 PARTIAL. Reviewer reported sudo status helpers despite explicit prohibition; no changes reported, compliance not verified. Preserve 1/20 done, no owner acceptance. Reviewable exact Mac artifacts required via existing authorized private access only; no new rights or public upload."
+    },
+    {
+      "milestone": "s2",
+      "text": "LB-CLEAN-03-FIX-01 preparation only, no dispatch: Mac Claude proposed isolated fixes D01 persistent MemoryHigh and lock lifecycle, D02 first-promote failure recovery, D03/D04 remove hard legacy dependencies without weakening identity/auth/approval checks, D06 Native refresh and admitted timetable contract, D08 source/pins reconciliation with server evidence. One existing Release Manager contract and manual first-install runbook; no old/new installer. Test empty target, failure recovery, reboot, routine release/rollback in isolation; preserve checkpoints and distinguish lab from real acceptance."
+    },
+    {
+      "milestone": "s3",
+      "text": "FIX-01 preparation only: Server Claude proposed read-only D01-D08 host contract evidence, primary D05 full backup/restore coverage and exact manifest, D07 canonical authority mapping (fail closed), D08 source reconciliation; no sudo or root-only reads. Identify authorized private reviewer artifact route without permission changes; if unavailable report HOLD. Timetable historical file ends Jan 4, canonical bundle Jan 18 conditional on installed match; target before Jan 4, verify actual freshness and admission. No production authorization, backup execution, deployment or new rights. S2/S3 BLOCKED, S4-S6 BACKLOG."
     }
   ]
 }
