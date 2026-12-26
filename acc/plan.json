@@ -246,6 +246,9 @@
     {
       "milestone": "s1",
       "text": "FIX-02 LOOP correction: F5 and OPS authority work verify only Live-Bahn's own authorization, scopes, replay protection, recovery and committed-generation startup. Orbit integration findings are not Live-Bahn blockers. Preserve F1-F4, pins, DR, exact manifests, independent review and owner approvals. No duplicate active tasks; reconcile their outputs before integration. No Orbit or production changes."
+    },
+    {
+      "text": "Owner clarification: full Live-Bahn/Orbit separation includes coordination, agents, system users, groups, permissions and access. Neither project coordinates or accesses the other. External owner/orchestrator tools are not project components or inter-project authority. Supersedes earlier wording about optional Orbit coordination/access. Verify actual isolation read-only; no account, permission, Orbit or production changes."
     }
   ]
 }
