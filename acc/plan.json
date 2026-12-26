@@ -70,7 +70,7 @@
     {
       "key": "s4",
       "title": "BACKUP & CLEAN INSTALL",
-      "state": "BACKLOG",
+      "state": "BLOCKED",
       "scope": "Fresh installation from zero by Server Claude using existing Release Manager tooling; no legacy installer.py clean-install or new installer. Authorized maintenance target 60 minutes. Qualify package, fresh timetable and timed rehearsal before downtime. Exact approved Live-Bahn-only cleanup; protect unknown and unrelated services.",
       "acceptance": "Protected backup outside cleanup scope, SHA256, isolated functional DR PASS before removal; separate stop/cleanup/install authorization, exact manifest, tested rollback deadline and fresh installation health.",
       "items": [
@@ -249,6 +249,18 @@
     },
     {
       "text": "Owner clarification: full Live-Bahn/Orbit separation includes coordination, agents, system users, groups, permissions and access. Neither project coordinates or accesses the other. External owner/orchestrator tools are not project components or inter-project authority. Supersedes earlier wording about optional Orbit coordination/access. Verify actual isolation read-only; no account, permission, Orbit or production changes."
+    },
+    {
+      "milestone": "s1",
+      "text": "2026-12-26 FIX-02 checkpoint: integration task t-d30d9626f9627afe027e6da5608af41b CLAIMED, no final reply. DEV Codex t-b2b1a963bff63f44f20d638b3390b0a6 reports DR 4/4 (mocked), focused no-preview 5/5, broader contract 10/11, pins 2/2 (scratch). Final integrated kit and independent review pending. Preserve historical completed DEV item; no new completion or acceptance."
+    },
+    {
+      "milestone": "s3",
+      "text": "FIX-02 OPS Codex t-235390dd2be88339037c738b92f18901 REPLIED PARTIAL/HOLD: legacy V2 checkout 783265b, Native production source/identity/installed hashes/outbox/refresh UNKNOWN. Own authorization mechanism reported by OPS Claude but final operational contract not qualified. S2/S3 BLOCKED."
+    },
+    {
+      "milestone": "s4",
+      "text": "FIX-02 OPS Claude t-0944a4aa858b604736438fd5f5124f48 REPLIED HOLD: proposed 60-minute runbook only, not executable. S4 BLOCKED pending exact hashed inventory, qualified package and schedule, protected backup, off-host target, isolated functional DR, restore script and timed rehearsal, separate owner approvals. S5/S6 BACKLOG. No production authorization."
     }
   ]
 }
