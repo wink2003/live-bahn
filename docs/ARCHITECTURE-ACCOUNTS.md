@@ -4,7 +4,7 @@ Effective 2026-12-25. Addendum to [LB-ARCH-CLEAN-01](ROADMAP.md). Planning and a
 
 ## Autonomy boundary (binding)
 
-Owner clarification 2026-12-26: Live-Bahn is autonomous. Its authorization, runtime, Release Manager, Control Center, backup, rollback and DR must work independently of Orbit. ACC/Gateway are optional development coordination/access tools; their access controls remain binding when used, but Orbit Guard/Passkey/A2 are not Live-Bahn acceptance or runtime dependencies. Verify Live-Bahn's own fail-closed, operation/artifact/scope-bound authorization and separate owner approvals. Missing Orbit integration alone is not a blocker. No production authorization.
+Owner clarification 2026-12-26: Live-Bahn is autonomous. Its authorization, runtime, Release Manager, Control Center, backup, rollback and DR must work independently of Orbit. Live-Bahn and Orbit must have separate project coordination, agents, system users, groups, permissions and access boundaries. Neither project coordinates or accesses the other. External tools used by the owner/orchestrator are outside both project architectures and do not establish inter-project authority; their access controls remain binding. Orbit Guard/Passkey/A2 are not Live-Bahn acceptance or runtime dependencies. Verify Live-Bahn's own fail-closed, operation/artifact/scope-bound authorization and separate owner approvals. Missing Orbit integration alone is not a blocker. No production authorization.
 
 ## Architecture and evidence
 
