@@ -71,7 +71,7 @@
       "key": "s4",
       "title": "BACKUP & CLEAN INSTALL",
       "state": "BACKLOG",
-      "scope": "Fresh installation from zero in authorized maintenance, target approximately 60 minutes. Before downtime qualify package, fresh timetable and timed rehearsal. Remove only exact approved Live-Bahn components; protect unknown and unrelated services.",
+      "scope": "Fresh installation from zero by Server Claude using existing Release Manager tooling; no legacy installer.py clean-install or new installer. Authorized maintenance target 60 minutes. Qualify package, fresh timetable and timed rehearsal before downtime. Exact approved Live-Bahn-only cleanup; protect unknown and unrelated services.",
       "acceptance": "Protected backup outside cleanup scope, SHA256, isolated functional DR PASS before removal; separate stop/cleanup/install authorization, exact manifest, tested rollback deadline and fresh installation health.",
       "items": [
         {
@@ -193,6 +193,14 @@
     {
       "milestone": "s3",
       "text": "2026-12-26 BLOCKED: server inventory and installation contract reported in t-d8fc5858df30bdeb2f7cc39208ff68ce and t-3bfe511e7bd80dc25c4dddec618a99eb. Root-only inventory/hashes incomplete, preview dependency and volatile MemoryHigh unresolved, canonical Guard/Passkey/A2 unverified, exact owner installation plan not approved. Timetable in inspected bundle ends 2027-01-04; installed behavior not verified. No S3 item done. S4-S6 remain backlog, no protected backup/DR PASS, approved manifest/rehearsal, installation or production acceptance. No authorization granted."
+    },
+    {
+      "milestone": "s4",
+      "text": "Owner-approved CLEAN-03 unified architecture: first installation is agent-led using the existing Release Manager server tooling, not legacy installer.py clean-install. No new installer/uninstaller/deployment engine. Preserve existing packages, checkpoints, tests and DR evidence as historical artifacts; do not treat legacy installer rehearsals as qualification of the unified path. Reconcile one tooling/outbox/unit/pins/refresh contract before downtime. All backup, isolated functional DR, exact manifest, Guard/Passkey/A2 and separate owner approvals remain mandatory. No production authorization."
+    },
+    {
+      "milestone": "s2",
+      "text": "Mac task t-0d296c76002a2ced74b0159ee12dfc9b REPLIED; tools c08f9dd83d971853142dea8132a9d8ccbb8219f1 clean via MacGateway. Component set exists, but RUNBOOK invokes legacy installer and reports incompatible tooling/outbox/unit/drop-in. Independent review must reconcile with server reports t-3bfe511e7bd80dc25c4dddec618a99eb and t-d8fc5858df30bdeb2f7cc39208ff68ce. Lab tests are not server acceptance. S2/S3 remain BLOCKED; progress unchanged. Reviewer offline at check."
     }
   ]
 }
