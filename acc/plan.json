@@ -232,6 +232,13 @@
     {
       "milestone": "s3",
       "text": "Local synthetic lab DR PASS does not qualify protected production backup or restore. Canonical authority, production source, exact inventory hashes, release identity and final launcher pins remain unresolved. S2/S3 BLOCKED; S4-S6 BACKLOG. No acceptance or production authorization."
+    },
+    {
+      "milestone": "s1",
+      "text": "Independent local review t-13d85b622834a04ffc1c08717485672e REPLIED HOLD: R01/R03/R04/R05(lab)/R07 PASS; R02/R06/R08 HOLD. F1 interrupted promote approval recovery, F2 missing active approval DR regression, F3 incorrect rollback timing, F4 unverified candidate after reboot, F5 incomplete scopes. Reviewer saw prior author summary, not blind. No production qualification. Independent review item remains open until PASS."
+    },
+    {
+      "text": "Owner approves FIX-02 PARALLEL LOOP, maximum three correction iterations. Claude DEV owns F1/F4/F5 and integration; Codex DEV owns F2/F3/panel/pins/RUNBOOK in separate worktree; Claude OPS canonical authority; Codex OPS server source/identity/contract strictly read-only. Claude local reviewer only after integration. One task per ready participant, no duplicate work or continuous polling. Local focused corrections only; STOP on insufficient authority or scope expansion. Preserve original, canonical DEV and current Control Center. No sudo, new rights, spending, secret transfer, production, deployment or gate bypass. Owner alone accepts stages and separately authorizes INT-05C."
     }
   ]
 }
