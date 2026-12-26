@@ -4,7 +4,7 @@
       "key": "s1",
       "title": "DEV READY",
       "state": "RUNNING",
-      "scope": "CLEAN-03 ACTIVE. Finish relevant INT-05R, local integration and independent review; preserve deferred installer evidence. INT-05C separately approved.",
+      "scope": "FIX-02 integrated DEV checkpoint 7daa0bf reported; lab tests completed, production HOLD. Independent local review pending: verify bundle, kit, regressions, no-preview and unresolved authority/startup/scopes. INT-05C requires separate approval; real INT-06/07 pending.",
       "acceptance": "Real INT-06: live feed, Cologne/Bonn, map/schematic; INT-07 exact checkpoint.",
       "items": [
         {
@@ -261,6 +261,10 @@
     {
       "milestone": "s4",
       "text": "FIX-02 OPS Claude t-0944a4aa858b604736438fd5f5124f48 REPLIED HOLD: proposed 60-minute runbook only, not executable. S4 BLOCKED pending exact hashed inventory, qualified package and schedule, protected backup, off-host target, isolated functional DR, restore script and timed rehearsal, separate owner approvals. S5/S6 BACKLOG. No production authorization."
+    },
+    {
+      "milestone": "s1",
+      "text": "FIX-02 integration t-d30d9626f9627afe027e6da5608af41b REPLIED: HEAD 7daa0bfdef7653d7df157e61ebb63a1d131910c3, tree dd4422c2acea62a42b2863c90f57db907751ceb5, kit 94 files; reported ops 288 OK (7 skipped), synthetic labs 140/140 and 121/121, baseline 9 failures + 2 errors unchanged. Candidate available for independent local review, not accepted. HOLD: issuer/authority, running unverified candidate after kill, scopes, no-preview rehearsal, real runtime and old-install restore unverified. Local reviewer currently offline. Existing done flags and milestone states unchanged; no dispatch or production authorization."
     }
   ]
 }
